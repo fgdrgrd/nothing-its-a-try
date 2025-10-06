@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GubbuTube</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">🎥 GubbuTube</div>
+    <input type="text" id="search" placeholder="Search videos...">
+    <button id="searchBtn">🔍</button>
+    <button id="uploadBtn">➕ Upload</button>
+    <button id="channelBtn">👤 My Channel</button>
+  </header>
+
+  <main>
+    <section id="video-list" class="videos"></section>
+  </main>
+
+  <!-- Upload Modal -->
+  <div id="uploadModal" class="modal">
+    <div class="modal-content">
+      <h2>Upload a Video</h2>
+      <input type="text" id="videoTitle" placeholder="Video Title">
+      <input type="text" id="videoURL" placeholder="Paste YouTube or MP4 URL">
+      <textarea id="videoDesc" placeholder="Description..."></textarea>
+      <button id="publishBtn">Publish</button>
+      <button id="closeModal">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
